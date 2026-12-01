@@ -1,0 +1,14 @@
+KILLER HATSUNE MIKU - chart MASTER (generee par IA)
+====================================================
+Contenu de l'archive :
+- killer_hatsune_miku_master.sus : la chart complete (SUS v2.7, MASTER 33)
+- VERIFICATION.txt               : sha256 + stats pour verifier l'integrite
+
+Utilisation :
+1. Verifier : sha256sum killer_hatsune_miku_master.sus
+   (doit correspondre a VERIFICATION.txt)
+2. Placer le MP3 du morceau a cote du .sus (nom indique dans #WAVE)
+3. Ouvrir dans un editeur/joueur SUS (ex. sus-editor)
+
+Chart : BPM 197.26 - 107 mesures - 827 notes (784 taps / 33 holds / 10 flicks / 6 doubles)
+Grille 1/12 de temps (triolets 12/8 inclus) - bloc APPENDIX de comparaison inter-IA inclus.

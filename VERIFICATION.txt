@@ -1,0 +1,17 @@
+VERIFICATION - killer_hatsune_miku_master.sus
+==============================================
+sha256 : 19edfa10bd84117441792646c2e436c0128bf65f9ec3db85993a730eae35665c
+md5    : ef211d38ad76b9687c4bb280b35a685e
+taille : 35 893 octets
+lignes : 496
+
+Contenu valide (parseur sus-io 0.2.1) :
+- BPM  : [(mesure 0, 197.26)] constant
+- Mesures : 4/4 (bar length 4.0), 107 mesures
+- Taps : 784   Flicks (directional up) : 10   Holds : 33 (66 lignes)   Doubles : 6
+- Ecart minimum entre 2 notes d'une meme lane : 6 slots = 1/4 de temps (~76 ms)
+- Grille : 1/12 de temps (binaires 1/4 + triolets 1/6 representes)
+
+Verifier apres telechargement (Linux/macOS) :
+  sha256sum killer_hatsune_miku_master.sus
+Le hash doit correspondre exactement a celui ci-dessus.
